@@ -15,7 +15,7 @@ Verified Meta Tech Provider · Odoo Partner · Bandung, Indonesia
 
 ## Who We Are
 
-PT NTJ Application Studio is a software studio in Bandung, Indonesia, specialising in integration and upgrade work. We build web applications, mobile apps, WhatsApp automation and custom platforms.
+PT NTJ Application Studio is a software studio in Bandung, Indonesia, specialising in integration and upgrade work. We integrate and upgrade the systems your business already runs on: WhatsApp Business Platform, Odoo, and Laravel. New builds when they connect to WhatsApp, Odoo, or payments.
 
 **8+ production systems shipped since 2023 · 5+ industries served · Verified Meta Tech Provider · Odoo Partner**
 
@@ -38,10 +38,12 @@ Industries: Tourism · Retail · F&B · Faith Organisations · Non-profit
 
 ## How We Work
 
-1. **Paid audit / discovery**: a fixed-price audit (migrations, upgrades, rescues) or discovery and specification (new builds) before any build commitment.
-2. **Design**: wireframes, user flows and data models, approved before development starts.
-3. **Development**: iterative sprints with staging demos and quality assurance in each sprint.
-4. **Deployment**: go-live with monitoring, staff training and post-launch support.
+1. **Tell us what's broken**: share the system, the problem and the goal.
+2. **Paid discovery + spec**: every migration, upgrade or rescue starts with a paid, fixed-price audit; new builds start with discovery and a specification.
+3. **Build + integrate**: iterative delivery with weekly demos.
+4. **Launch + support**: go-live, then ongoing support.
+
+The first slice is typically live in 4–8 weeks; the full timeline is fixed after the audit.
 
 ---
 
@@ -87,7 +89,7 @@ Feedback, bug reports and pull requests are welcome. Open an issue or submit a P
 NTJ Application Studio® is a registered trademark of PT NTJ Application Studio (IDM001420012).
 Personal data is handled under Indonesia's UU PDP.
 
-[Terms of Service](https://www.ntj.co.id/terms-of-service?lang=en) · [Privacy Policy](https://www.ntj.co.id/privacy-policy?lang=en) · [Relaya Privacy Policy](https://www.ntj.co.id/privacy-policy-relaya?lang=en)
+[Terms of Service](https://www.ntj.co.id/terms-of-service?lang=en) · [Privacy Policy](https://www.ntj.co.id/privacy-policy?lang=en) · [Privacy Policy (WhatsApp)](https://www.ntj.co.id/privacy-policy-relaya?lang=en)
 
 ---
 
