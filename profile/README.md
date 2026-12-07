@@ -26,11 +26,11 @@ Industries: Tourism · Retail · F&B · Faith Organisations · Non-profit
 ## What We Build
 
 - **WhatsApp Business Platform & Automation**: official WhatsApp Business Platform integrations as a Verified Meta Tech Provider: AI virtual agents, template messaging and broadcasts, agent routing and human handover.
-- **Custom Web Applications**: Laravel and Vue.js admin dashboards, internal portals, multi-tenant SaaS and API-first integrations.
+- **Custom Web Applications**: Laravel and Vue.js admin dashboards, internal portals and API-first integrations.
 - **Odoo**: Odoo implementation, upgrades and migrations as an Odoo Partner.
-- **Cross-Platform Mobile Apps**: Flutter and React Native apps for iOS and Android, offline-first with GPS and camera integration, and PWAs.
+- **Cross-Platform Mobile Apps**: Flutter and React Native apps for iOS and Android, and PWAs.
 - **POS & Inventory**: multi-outlet Point-of-Sale with stock sync and back-office reporting.
-- **Content & Engagement Platforms**: event ticketing with QR check-in, live Q&A and polling, booking engines and headless CMS builds.
+- **Content & Engagement Platforms**: event ticketing with QR check-in, live Q&A and booking engines.
 
 **Our stack:** Laravel · Vue.js · Go · Python · Flutter · React Native
 
@@ -51,7 +51,7 @@ We use modern agentic AI workflows to ship faster, and we are open about where a
 
 - **AI-Augmented Engineering**: AI speeds up prototyping, code generation and design.
 - **Human-in-the-Loop**: every AI-assisted output is reviewed and approved by a qualified engineer before it ships.
-- **Your Data Stays Yours**: we never use client or user data to train AI models.
+- **Your Data Stays Yours**: client and user data never trains public AI models.
 - **AI Ethics**: follows the AI ethics guidance in SE Menkominfo No. 9/2023.
 
 ---
@@ -60,11 +60,11 @@ We use modern agentic AI workflows to ship faster, and we are open about where a
 
 | Project | Description |
 |---|---|
-| WhatsApp Multi-Agent Inbox (Gereja Keluarga Allah, 2025–2026) | Meta Cloud API integration with a 12-agent inbox, automated routing and CRM sync |
+| WhatsApp Multi-Agent Inbox (Gereja Keluarga Allah, 2025–present) | Meta Cloud API integration with a 12-agent inbox, automated routing and CRM sync |
 | Odoo v15 → v19 Migration (subcontract, 2026–present) | Migration with full custom code replacement for an Indonesian membership organisation |
 | Multi-Outlet POS | Web POS and back-office for a tourism company with stock sync across 6 outlets; built by NTJ as development partner to LINJS |
 | Company Profile Website (ITDP Indonesia, 2026–present) | Built by NTJ as subcontractor, via FreshMinds |
-| Community Operations Suite (Gereja Keluarga Allah, 2025–2026) | Six connected systems: event ticketing with QR check-in, tour booking, WhatsApp Live Q&A, invitations and RSVP, and more |
+| Community Operations Suite (Gereja Keluarga Allah, 2025–present) | Six connected systems: event ticketing with QR check-in, tour booking, WhatsApp Live Q&A, invitations and RSVP, and more |
 
 > Full case studies: [www.ntj.co.id/case-studies](https://www.ntj.co.id/case-studies?lang=en)
 
