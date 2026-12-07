@@ -38,7 +38,7 @@ Industries: Tourism · Retail · F&B · Faith Organisations · Non-profit
 
 ## How We Work
 
-1. **Discovery**: we agree on requirements, constraints and what success looks like.
+1. **Paid audit / discovery**: a fixed-price audit (migrations, upgrades, rescues) or discovery and specification (new builds) before any build commitment.
 2. **Design**: wireframes, user flows and data models, approved before development starts.
 3. **Development**: iterative sprints with staging demos and quality assurance in each sprint.
 4. **Deployment**: go-live with monitoring, staff training and post-launch support.
