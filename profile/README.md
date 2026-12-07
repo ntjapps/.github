@@ -97,7 +97,7 @@ Feedback, bug reports and pull requests are welcome. Open an issue or submit a P
 ## Legal
 
 **PT NTJ Application Studio** · Registered in Indonesia · Bandung, Indonesia
-NTJ® is a registered trademark of PT NTJ Application Studio (IDM001420012).
+NTJ Application Studio® is a registered trademark of PT NTJ Application Studio (IDM001420012).
 Personal data is handled under Indonesia's UU PDP: a published privacy policy, data processing agreements with clients, and a breach response procedure.
 
 [Terms of Service](https://www.ntj.co.id/terms-of-service?lang=en) · [Privacy Policy](https://www.ntj.co.id/privacy-policy?lang=en) · [Relaya Privacy Policy](https://www.ntj.co.id/privacy-policy-relaya?lang=en)
