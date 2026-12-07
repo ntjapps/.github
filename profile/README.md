@@ -2,7 +2,7 @@
 
 # PT NTJ Application Studio
 
-**Enterprise-grade. SME-friendly. Built to scale.**
+**Integration & upgrade specialists. WhatsApp, Odoo, Laravel.**
 
 Verified Meta Tech Provider · Odoo Partner · Bandung, Indonesia
 
@@ -17,21 +17,9 @@ Verified Meta Tech Provider · Odoo Partner · Bandung, Indonesia
 
 PT NTJ Application Studio is a software development company in Bandung, Indonesia. We build web applications, mobile apps, WhatsApp automation and custom platforms for growing SMEs and established private companies.
 
-**Trusted since 2023 · 5+ industries served · Verified Meta Tech Provider · Odoo Partner**
-
+**8+ production systems shipped since 2023 · 5+ industries served · Verified Meta Tech Provider · Odoo Partner**
 
 Industries: Tourism · Retail · F&B · Faith Organisations · Non-profit
-
----
-
-## Two Tracks. One Standard.
-
-|  | SME Starter | Enterprise |
-|---|---|---|
-| **Who** | Growing businesses, 10–200 staff | Established private companies with complex integration needs |
-| **What** | Ready-to-deploy modules: POS, CRM or WhatsApp Bot | Custom full-scope systems |
-| **Timeline** | Typically 4–8 weeks | Project-based |
-| **Pricing** | [Contact for pricing](https://wa.me/6283869843600) | [Custom quote](mailto:admin@ntj.co.id) |
 
 ---
 
@@ -97,7 +85,7 @@ Feedback, bug reports and pull requests are welcome. Open an issue or submit a P
 
 **PT NTJ Application Studio** · Registered in Indonesia · Bandung, Indonesia
 NTJ Application Studio® is a registered trademark of PT NTJ Application Studio (IDM001420012).
-Personal data is handled under Indonesia's UU PDP: a published privacy policy, data processing agreements with clients, and a breach response procedure.
+Personal data is handled under Indonesia's UU PDP.
 
 [Terms of Service](https://www.ntj.co.id/terms-of-service?lang=en) · [Privacy Policy](https://www.ntj.co.id/privacy-policy?lang=en) · [Relaya Privacy Policy](https://www.ntj.co.id/privacy-policy-relaya?lang=en)
 
