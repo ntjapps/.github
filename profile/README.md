@@ -19,7 +19,7 @@ PT NTJ Application Studio is a software development company in Bandung, Indonesi
 
 **8+ production systems shipped since 2023 · 5+ industries served · Verified Meta Tech Provider · Odoo Partner**
 
-Industries: Tourism · Retail · F&B · Faith Organisations · Non-profit
+Industries: Tourism · Retail · Faith Organisations · Non-profit
 
 ---
 
