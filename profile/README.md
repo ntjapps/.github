@@ -15,7 +15,7 @@ Verified Meta Tech Provider · Odoo Partner · Bandung, Indonesia
 
 ## Who We Are
 
-PT NTJ Application Studio is a software development company in Bandung, Indonesia. We build web applications, mobile apps, WhatsApp automation and custom platforms for growing SMEs and established private companies.
+PT NTJ Application Studio is a software studio in Bandung, Indonesia, specialising in integration and upgrade work. We build web applications, mobile apps, WhatsApp automation and custom platforms.
 
 **8+ production systems shipped since 2023 · 5+ industries served · Verified Meta Tech Provider · Odoo Partner**
 
