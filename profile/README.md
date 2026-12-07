@@ -25,12 +25,10 @@ Industries: Tourism · Retail · F&B · Faith Organisations · Non-profit
 
 ## What We Build
 
-- **WhatsApp Business Platform & Automation**: official WhatsApp Business Platform integrations as a Verified Meta Tech Provider: AI virtual agents, template messaging and broadcasts, agent routing and human handover.
-- **Custom Web Applications**: Laravel and Vue.js admin dashboards, internal portals and API-first integrations.
-- **Odoo**: Odoo implementation, upgrades and migrations as an Odoo Partner.
-- **Cross-Platform Mobile Apps**: Flutter and React Native apps for iOS and Android, and PWAs.
-- **POS & Inventory**: multi-outlet Point-of-Sale with stock sync and back-office reporting.
-- **Content & Engagement Platforms**: event ticketing with QR check-in, live Q&A and booking engines.
+- **WhatsApp Business Platform** (Verified Meta Tech Provider): Cloud API integration, template and flow setup, AI virtual agents and automation, and migration from unofficial APIs or other BSPs.
+- **Odoo** (Odoo Partner): implementation, version migrations, custom module upgrades, and integrations, including WhatsApp + Odoo.
+- **Laravel + Vue**: version upgrades, rescue and maintenance of existing apps, and integration-heavy web apps and portals (payments, WhatsApp, Odoo).
+- **New builds**: web and mobile apps (Flutter, React Native, PWA) when they connect to WhatsApp, Odoo, or payments, such as multi-outlet POS and event ticketing with QR check-in.
 
 **Our stack:** Laravel · Vue.js · Go · Python · Flutter · React Native
 
