@@ -105,4 +105,4 @@ We reply within 1 business day.
 
 ---
 
-*Dependable software, built to grow with your business.*
+*Integration & upgrade specialists. WhatsApp, Odoo, Laravel.*
