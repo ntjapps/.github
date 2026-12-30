@@ -60,11 +60,11 @@ We use modern agentic AI workflows to ship faster, and we are open about where a
 
 | Project | Description |
 |---|---|
-| WhatsApp Multi-Agent Inbox (Gereja Keluarga Allah, 2025–present) | Meta Cloud API integration with a 12-agent inbox, automated routing and CRM sync |
-| Odoo v15 → v19 Migration (subcontract, 2026–present) | Migration with full custom code replacement for an Indonesian membership organisation |
-| Multi-Outlet POS | Web POS and back-office for a tourism company with stock sync across 6 outlets; built by NTJ as development partner to LINJS |
-| Company Profile Website (ITDP Indonesia, 2026–present) | Built by NTJ as subcontractor, via FreshMinds |
-| Community Operations Suite (Gereja Keluarga Allah, 2025–present) | Six connected systems: event ticketing with QR check-in, tour booking, WhatsApp Live Q&A, invitations and RSVP, and more |
+| WhatsApp Multi-Agent Inbox (Gereja Keluarga Allah, 2025–2026) | Built a Meta Cloud API integration with a 12-agent inbox, automated routing and CRM sync; live in 5 weeks |
+| Odoo v15 → v19 Migration (subcontract, 2026) | Migration with full custom code replacement for an Indonesian membership organisation; completed in 2026 |
+| Multi-Outlet POS | Built a web POS and back-office for a tourism company with stock sync across 6 outlets; built by NTJ as development partner to [LINJS](https://linjs.site/) |
+| Company Profile Website (ITDP Indonesia, 2026–present) | Built by NTJ as subcontractor via FreshMinds, together with our affiliate [LINJS](https://linjs.site/) |
+| Community Operations Suite (Gereja Keluarga Allah, 2025–2026) | Built six connected systems: event ticketing with QR check-in, tour booking, WhatsApp Live Q&A, invitations and RSVP, and more |
 
 > Full case studies: [www.ntj.co.id/case-studies](https://www.ntj.co.id/case-studies?lang=en)
 
